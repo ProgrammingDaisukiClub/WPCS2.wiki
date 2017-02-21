@@ -7,3 +7,8 @@ bundle exec rails db:migrate:reset
 ```
 bundle exec rails s
 ```
+
+## テストデータ挿入
+```
+bundle exec rake sample_data:generate
+```
