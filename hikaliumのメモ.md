@@ -12,3 +12,9 @@ bundle exec rails s
 ```
 bundle exec rake sample_data:generate
 ```
+
+## いろいろ確認
+```
+rails console 
+```
+- Problem.count
