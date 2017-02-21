@@ -23,3 +23,4 @@ rails console
 ```
 bundle exec rubocop -a
 ```
+これをやると、修正できる問題は自動で直してくれる。
