@@ -18,3 +18,8 @@ bundle exec rake sample_data:generate
 rails console 
 ```
 - Problem.count
+
+## rubocop走らせたい
+```
+bundle exec rubocop -a
+```
