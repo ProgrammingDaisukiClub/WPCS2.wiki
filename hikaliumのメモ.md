@@ -24,3 +24,10 @@ rails console
 bundle exec rubocop -a
 ```
 これをやると、修正できる問題は自動で直してくれる。
+
+## カラム追加したいな
+```
+rails generate migration Addカラム名Toテーブル名 カラム名:型名
+```
+- https://joppot.info/2014/05/23/1430
+- http://qiita.com/ihatov08/items/7a33c532884d1fab6f0d
