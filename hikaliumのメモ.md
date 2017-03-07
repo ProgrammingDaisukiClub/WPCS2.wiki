@@ -5,7 +5,7 @@ bundle exec rails db:migrate:reset
 
 ## 起動コマンド
 ```
-bundle exec rails s
+bundle exec rails s -b 0.0.0.0
 ```
 
 ## テストデータ挿入
