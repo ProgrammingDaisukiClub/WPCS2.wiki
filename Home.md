@@ -1,6 +1,6 @@
 ## 運用マニュアル
 ### 開発側
-* [開発・運用マニュアル](https://github.com/ProgrammingDaisukiClub/WPCS2/wiki/%E9%96%8B%E7%99%BA%E3%83%BB%E9%81%8B%E7%94%A8%E6%99%82%E3%81%AB%E8%A6%8B%E3%82%8B%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
+* [開発・運用マニュアル](https://github.com/ProgrammingDaisukiClub/WPCS2/wiki/%E9%96%8B%E7%99%BA%E3%83%BB%E9%81%8B%E7%94%A8%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 * [困った時見る場所](https://github.com/ProgrammingDaisukiClub/WPCS2/wiki/%E5%9B%B0%E3%81%A3%E3%81%9F%E6%99%82%E8%A6%8B%E3%82%8B%E5%A0%B4%E6%89%80)
 
 ### 作問側
