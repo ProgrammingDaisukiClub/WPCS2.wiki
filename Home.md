@@ -1,7 +1,7 @@
 ## 運用マニュアル
 ### 開発側
 * [環境構築](https://github.com/ProgrammingDaisukiClub/WPCS2/wiki/%E9%96%8B%E7%99%BA%E3%83%BB%E9%81%8B%E7%94%A8%E6%99%82%E3%81%AB%E8%A6%8B%E3%82%8B%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
-* [困った時見る場所]()
+* [困った時見る場所](https://github.com/ProgrammingDaisukiClub/WPCS2/wiki/%E5%9B%B0%E3%81%A3%E3%81%9F%E6%99%82%E8%A6%8B%E3%82%8B%E5%A0%B4%E6%89%80)
 
 ### 作問側
 * [問題のアップロード](https://github.com/ProgrammingDaisukiClub/WPCS2/wiki/%E4%BD%9C%E5%95%8F%E5%81%B4:%E3%82%B3%E3%83%B3%E3%83%86%E3%82%B9%E3%83%88%E3%82%B5%E3%82%A4%E3%83%88%E3%81%AB%E5%95%8F%E9%A1%8C%E3%82%92%E3%82%A2%E3%83%83%E3%83%97%E3%83%AD%E3%83%BC%E3%83%89%E3%81%99%E3%82%8B)
